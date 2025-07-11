@@ -1,0 +1,4 @@
+kind: wasmer.io/App.v0
+name: rust-wasmer-starter
+owner: hikime
+package: .
